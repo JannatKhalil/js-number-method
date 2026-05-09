@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS Number Methods Assignment (Styled)</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f2f6ff;
+}
+
+header {
+    background: #511d66;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: scale(1.01);
+}
+
+h2 {
+    color: #0a3330;
+}
+
+button {
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: rgb(65, 34, 34);
+}
+
+.output {
+    margin-top: 10px;
+    background:rgb(205, 178, 236);
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>JavaScript Number Methods </h1>
+
+</header>
+
+<div class="container">
+
+<section>
+<h2>1. toString()</h2>
+<button onclick="runToString()">Run</button>
+<div class="output" id="out1"></div>
+</section>
+
+<section>
+<h2>2. toFixed()</h2>
+<button onclick="runToFixed()">Run</button>
+<div class="output" id="out2"></div>
+</section>
+
+<section>
+<h2>3. toPrecision()</h2>
+<button onclick="runToPrecision()">Run</button>
+<div class="output" id="out3"></div>
+</section>
+
+<section>
+<h2>4. Number()</h2>
+<button onclick="runNumber()">Run</button>
+<div class="output" id="out4"></div>
+</section>
+
+<section>
+<h2>5. parseInt()</h2>
+<button onclick="runParseInt()">Run</button>
+<div class="output" id="out5"></div>
+</section>
+
+<section>
+<h2>6. parseFloat()</h2>
+<button onclick="runParseFloat()">Run</button>
+<div class="output" id="out6"></div>
+</section>
+
+<section>
+<h2>7. isNaN()</h2>
+<button onclick="runIsNaN()">Run</button>
+<div class="output" id="out7"></div>
+</section>
+
+<section>
+<h2>8. isFinite()</h2>
+<button onclick="runIsFinite()">Run</button>
+<div class="output" id="out8"></div>
+</section>
+
+<section>
+<h2>9. valueOf()</h2>
+<button onclick="runValueOf()">Run</button>
+<div class="output" id="out9"></div>
+</section>
+
+<section>
+<h2>10. Number.isInteger()</h2>
+<button onclick="runIsInteger()">Run</button>
+<div class="output" id="out10"></div>
+</section>
+
+</div>
+
+<script>
+function runToString(){
+ let num = 50;
+ document.getElementById("out1").innerText = num.toString();
+}
+
+function runToFixed(){
+ let num = 5.678;
+ document.getElementById("out2").innerText = num.toFixed(2);
+}
+
+function runToPrecision(){
+ let num = 5.6789;
+ document.getElementById("out3").innerText = num.toPrecision(3);
+}
+
+function runNumber(){
+ let num = Number("100");
+ document.getElementById("out4").innerText = num;
+}
+
+function runParseInt(){
+ let num = parseInt("50.99");
+ document.getElementById("out5").innerText = num;
+}
+
+function runParseFloat(){
+ let num = parseFloat("50.99");
+ document.getElementById("out6").innerText = num;
+}
+
+function runIsNaN(){
+ let res = isNaN("hello");
+ document.getElementById("out7").innerText = res;
+}
+
+function runIsFinite(){
+ let res = isFinite(100);
+ document.getElementById("out8").innerText = res;
+}
+
+function runValueOf(){
+ let num = 25;
+ document.getElementById("out9").innerText = num.valueOf();
+}
+
+function runIsInteger(){
+ let res = Number.isInteger(10);
+ document.getElementById("out10").innerText = res;
+}
+</script>
+
+</body>
+</html>
